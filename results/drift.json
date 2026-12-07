@@ -1,0 +1,124 @@
+{
+  "reference": "Czech reference",
+  "per_test_alpha": 0.01,
+  "comparisons": {
+    "control": {
+      "title": "Czech holdout",
+      "reference_images": 200,
+      "candidate_images": 200,
+      "status": "No drift detected",
+      "assessed_signals": 5,
+      "tests": {
+        "median confidence": {
+          "effect": 0.0962998102466793,
+          "p": 0.828685397182763,
+          "threshold": 0.2,
+          "reference_n": 68,
+          "candidate_n": 93,
+          "alert": false
+        },
+        "detections per image": {
+          "effect": 0.125,
+          "p": 0.08050040280210213,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": false
+        },
+        "brightness": {
+          "effect": 0.06499999999999995,
+          "p": 0.767191305766354,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": false
+        },
+        "blur": {
+          "effect": 0.05500000000000005,
+          "p": 0.9063568398670326,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": false
+        },
+        "class mix": {
+          "effect": 0.09956011448548761,
+          "p": 0.177,
+          "threshold": 0.15,
+          "alert": false,
+          "reference_share": [
+            0.7477477477477478,
+            0.2132132132132132,
+            0.0,
+            0.03903903903903904
+          ],
+          "candidate_share": [
+            0.6481876332622601,
+            0.29637526652452023,
+            0.0,
+            0.05543710021321962
+          ]
+        }
+      }
+    },
+    "new_streets": {
+      "title": "India new streets",
+      "reference_images": 200,
+      "candidate_images": 200,
+      "status": "Drift detected",
+      "assessed_signals": 5,
+      "tests": {
+        "median confidence": {
+          "effect": 0.38725490196078427,
+          "p": 0.0006934280966046646,
+          "threshold": 0.2,
+          "reference_n": 68,
+          "candidate_n": 39,
+          "alert": true
+        },
+        "detections per image": {
+          "effect": 0.19999999999999996,
+          "p": 0.0005551927328009132,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": true
+        },
+        "brightness": {
+          "effect": 0.42500000000000004,
+          "p": 6.632742302915813e-17,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": true
+        },
+        "blur": {
+          "effect": 0.9099999999999999,
+          "p": 5.358677659234563e-105,
+          "threshold": 0.2,
+          "reference_n": 200,
+          "candidate_n": 200,
+          "alert": true
+        },
+        "class mix": {
+          "effect": 0.09394715816734166,
+          "p": 0.313,
+          "threshold": 0.15,
+          "alert": false,
+          "reference_share": [
+            0.7477477477477478,
+            0.2132132132132132,
+            0.0,
+            0.03903903903903904
+          ],
+          "candidate_share": [
+            0.8256880733944955,
+            0.11926605504587157,
+            0.0,
+            0.05504587155963303
+          ]
+        }
+      }
+    }
+  }
+}

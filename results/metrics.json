@@ -1,0 +1,25 @@
+{
+  "checkpoint": "runs/yolov8n2/weights/best.pt",
+  "epochs": 12,
+  "validation_images": 200,
+  "mAP50": 0.12690971282978372,
+  "mAP50_95": 0.04279479838193455,
+  "per_class": {
+    "D00": {
+      "precision": 0.16958450890143098,
+      "recall": 0.29508196721311475
+    },
+    "D10": {
+      "precision": 0.16304745481621555,
+      "recall": 0.09144275244533742
+    },
+    "D20": {
+      "precision": 1.0,
+      "recall": 0.0
+    },
+    "D40": {
+      "precision": 0.0,
+      "recall": 0.0
+    }
+  }
+}

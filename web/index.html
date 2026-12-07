@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review · Detection QA</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/review.js"></script>
+</head>
+<body>
+  <header><a href="/" class="brand">Detection QA</a><nav><a href="/" aria-current="page">Review</a><a href="/reports">Reports</a></nav></header>
+  <main>
+    <div class="toolbar"><h1>Review queue</h1><div class="actions">
+      <label>Batch <select id="split"><option value="val">Czech validation</option><option value="new_streets">India new streets</option></select></label>
+      <label>Queue <select id="scope"><option value="budget">Top 15%</option><option value="flagged">All flagged</option></select></label>
+    </div></div>
+    <p id="status" role="status">Loading queue…</p>
+    <section id="review" class="review-grid" hidden>
+      <div>
+        <div id="frame" class="frame"><img id="photo" alt="RDD2022 road surface"><canvas id="overlay" aria-hidden="true"></canvas></div>
+        <div class="legend"><span>Selected prediction</span><span>Other predictions</span><label><input id="alternate" type="checkbox"> Show 512 px pass</label></div>
+      </div>
+      <aside class="panel">
+        <h2 id="category"></h2><p id="confidence"></p>
+        <h3>Flag reasons</h3><ul id="reasons"></ul>
+        <div class="actions"><button id="accept" type="button">Accept</button><button id="reject" type="button" class="secondary">Reject</button></div>
+        <form id="relabel"><label for="replacement">Replacement class</label><select id="replacement" required></select><button type="submit" class="secondary">Relabel</button></form>
+      </aside>
+    </section>
+    <p><a href="/api/reviews.csv">Export review decisions as CSV</a></p>
+  </main>
+</body>
+</html>

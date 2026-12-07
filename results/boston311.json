@@ -1,0 +1,5190 @@
+{
+  "year": 2024,
+  "weekly": [
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Allston / Brighton",
+      "reports": 7
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Back Bay",
+      "reports": 9
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Dorchester",
+      "reports": 20
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 12
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Hyde Park",
+      "reports": 4
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Jamaica Plain",
+      "reports": 10
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Roslindale",
+      "reports": 3
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "West Roxbury",
+      "reports": 15
+    },
+    {
+      "week": "2024-01-01",
+      "neighborhood": "Unspecified",
+      "reports": 3
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Allston / Brighton",
+      "reports": 19
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Back Bay",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Boston",
+      "reports": 10
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Charlestown",
+      "reports": 27
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Dorchester",
+      "reports": 27
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 19
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "East Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Greater Mattapan",
+      "reports": 14
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Hyde Park",
+      "reports": 27
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Jamaica Plain",
+      "reports": 21
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Roslindale",
+      "reports": 12
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Roxbury",
+      "reports": 24
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 9
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "South End",
+      "reports": 3
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "West Roxbury",
+      "reports": 12
+    },
+    {
+      "week": "2024-01-08",
+      "neighborhood": "Unspecified",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Allston",
+      "reports": 3
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Allston / Brighton",
+      "reports": 25
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Back Bay",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Boston",
+      "reports": 11
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Charlestown",
+      "reports": 10
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Dorchester",
+      "reports": 18
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 11
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Greater Mattapan",
+      "reports": 12
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Hyde Park",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Jamaica Plain",
+      "reports": 18
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Mission Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Roslindale",
+      "reports": 7
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 13
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "South End",
+      "reports": 6
+    },
+    {
+      "week": "2024-01-15",
+      "neighborhood": "West Roxbury",
+      "reports": 16
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Allston / Brighton",
+      "reports": 43
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Back Bay",
+      "reports": 21
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Beacon Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Charlestown",
+      "reports": 13
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Dorchester",
+      "reports": 30
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 13
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "East Boston",
+      "reports": 11
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Greater Mattapan",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Hyde Park",
+      "reports": 18
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Jamaica Plain",
+      "reports": 14
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Roslindale",
+      "reports": 18
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Roxbury",
+      "reports": 23
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 14
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "South End",
+      "reports": 12
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "West Roxbury",
+      "reports": 27
+    },
+    {
+      "week": "2024-01-22",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Allston",
+      "reports": 3
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Allston / Brighton",
+      "reports": 85
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Back Bay",
+      "reports": 24
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Beacon Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Charlestown",
+      "reports": 19
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Chestnut Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Dorchester",
+      "reports": 66
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 27
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "East Boston",
+      "reports": 85
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 8
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Greater Mattapan",
+      "reports": 32
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Hyde Park",
+      "reports": 24
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Jamaica Plain",
+      "reports": 31
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Mission Hill",
+      "reports": 19
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Roslindale",
+      "reports": 21
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Roxbury",
+      "reports": 45
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 43
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "South End",
+      "reports": 20
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "West Roxbury",
+      "reports": 32
+    },
+    {
+      "week": "2024-01-29",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Allston",
+      "reports": 3
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Allston / Brighton",
+      "reports": 29
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Back Bay",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Boston",
+      "reports": 8
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Charlestown",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Dorchester",
+      "reports": 39
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 19
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "East Boston",
+      "reports": 8
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Greater Mattapan",
+      "reports": 25
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Hyde Park",
+      "reports": 28
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Jamaica Plain",
+      "reports": 18
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Roslindale",
+      "reports": 20
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "Roxbury",
+      "reports": 15
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 16
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "South End",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-05",
+      "neighborhood": "West Roxbury",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Allston / Brighton",
+      "reports": 23
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Back Bay",
+      "reports": 17
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Dorchester",
+      "reports": 16
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 15
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Greater Mattapan",
+      "reports": 10
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Hyde Park",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Jamaica Plain",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Roslindale",
+      "reports": 9
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 10
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "South End",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-12",
+      "neighborhood": "West Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Allston / Brighton",
+      "reports": 24
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Back Bay",
+      "reports": 20
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Brighton",
+      "reports": 8
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Dorchester",
+      "reports": 19
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 15
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "East Boston",
+      "reports": 29
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Greater Mattapan",
+      "reports": 14
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Jamaica Plain",
+      "reports": 11
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Mission Hill",
+      "reports": 3
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Roslindale",
+      "reports": 10
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "South End",
+      "reports": 8
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "West Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-02-19",
+      "neighborhood": "Unspecified",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Allston / Brighton",
+      "reports": 28
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Back Bay",
+      "reports": 11
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Charlestown",
+      "reports": 8
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Dorchester",
+      "reports": 23
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 20
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Greater Mattapan",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Hyde Park",
+      "reports": 35
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Jamaica Plain",
+      "reports": 13
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Mission Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Roslindale",
+      "reports": 3
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Roxbury",
+      "reports": 23
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "South Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 18
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "South End",
+      "reports": 9
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "West Roxbury",
+      "reports": 17
+    },
+    {
+      "week": "2024-02-26",
+      "neighborhood": "Unspecified",
+      "reports": 2
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Allston",
+      "reports": 3
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Allston / Brighton",
+      "reports": 71
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Back Bay",
+      "reports": 28
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Beacon Hill",
+      "reports": 11
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Boston",
+      "reports": 18
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Charlestown",
+      "reports": 11
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Chestnut Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Dorchester",
+      "reports": 29
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 39
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "East Boston",
+      "reports": 25
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 9
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Greater Mattapan",
+      "reports": 15
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Hyde Park",
+      "reports": 24
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Jamaica Plain",
+      "reports": 26
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Mission Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Roslindale",
+      "reports": 12
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "Roxbury",
+      "reports": 43
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 28
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "South End",
+      "reports": 19
+    },
+    {
+      "week": "2024-03-04",
+      "neighborhood": "West Roxbury",
+      "reports": 20
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Allston / Brighton",
+      "reports": 35
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Back Bay",
+      "reports": 25
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Beacon Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Boston",
+      "reports": 11
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Charlestown",
+      "reports": 10
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Dorchester",
+      "reports": 39
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 23
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "East Boston",
+      "reports": 31
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 7
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Greater Mattapan",
+      "reports": 24
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Hyde Park",
+      "reports": 17
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Jamaica Plain",
+      "reports": 31
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Mission Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Roslindale",
+      "reports": 13
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "Roxbury",
+      "reports": 22
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 20
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "South End",
+      "reports": 13
+    },
+    {
+      "week": "2024-03-11",
+      "neighborhood": "West Roxbury",
+      "reports": 12
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Allston / Brighton",
+      "reports": 30
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Back Bay",
+      "reports": 15
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Beacon Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Boston",
+      "reports": 13
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Charlestown",
+      "reports": 10
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Dorchester",
+      "reports": 39
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 24
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "East Boston",
+      "reports": 6
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 5
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Greater Mattapan",
+      "reports": 38
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Hyde Park",
+      "reports": 7
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Jamaica Plain",
+      "reports": 22
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Mattapan",
+      "reports": 8
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Mission Hill",
+      "reports": 9
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Roslindale",
+      "reports": 2
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "Roxbury",
+      "reports": 30
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 18
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "South End",
+      "reports": 13
+    },
+    {
+      "week": "2024-03-18",
+      "neighborhood": "West Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Allston / Brighton",
+      "reports": 29
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Back Bay",
+      "reports": 64
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Beacon Hill",
+      "reports": 17
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Boston",
+      "reports": 24
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Brighton",
+      "reports": 7
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Charlestown",
+      "reports": 30
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Dorchester",
+      "reports": 60
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 33
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "East Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 12
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Greater Mattapan",
+      "reports": 16
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Hyde Park",
+      "reports": 22
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Jamaica Plain",
+      "reports": 59
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Mission Hill",
+      "reports": 14
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Roslindale",
+      "reports": 23
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Roxbury",
+      "reports": 50
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 21
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "South End",
+      "reports": 26
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "West Roxbury",
+      "reports": 3
+    },
+    {
+      "week": "2024-03-25",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Allston / Brighton",
+      "reports": 39
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Back Bay",
+      "reports": 56
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Beacon Hill",
+      "reports": 14
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Boston",
+      "reports": 22
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Charlestown",
+      "reports": 20
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Dorchester",
+      "reports": 50
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 50
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "East Boston",
+      "reports": 36
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 16
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Greater Mattapan",
+      "reports": 30
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Hyde Park",
+      "reports": 60
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Jamaica Plain",
+      "reports": 42
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Mission Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Roslindale",
+      "reports": 23
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Roxbury",
+      "reports": 41
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 22
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "South End",
+      "reports": 57
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "West Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-04-01",
+      "neighborhood": "Unspecified",
+      "reports": 2
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Allston / Brighton",
+      "reports": 19
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Back Bay",
+      "reports": 35
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Beacon Hill",
+      "reports": 14
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Boston",
+      "reports": 18
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Charlestown",
+      "reports": 10
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Dorchester",
+      "reports": 42
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 45
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "East Boston",
+      "reports": 57
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 7
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Greater Mattapan",
+      "reports": 13
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Hyde Park",
+      "reports": 20
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Jamaica Plain",
+      "reports": 14
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Mattapan",
+      "reports": 3
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Mission Hill",
+      "reports": 11
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Roslindale",
+      "reports": 18
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "Roxbury",
+      "reports": 28
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 22
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "South End",
+      "reports": 19
+    },
+    {
+      "week": "2024-04-08",
+      "neighborhood": "West Roxbury",
+      "reports": 24
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Allston / Brighton",
+      "reports": 19
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Back Bay",
+      "reports": 28
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Beacon Hill",
+      "reports": 21
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Boston",
+      "reports": 16
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Charlestown",
+      "reports": 12
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Dorchester",
+      "reports": 33
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 31
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "East Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Greater Mattapan",
+      "reports": 21
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Hyde Park",
+      "reports": 23
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Jamaica Plain",
+      "reports": 24
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Mattapan",
+      "reports": 3
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Mission Hill",
+      "reports": 15
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Roslindale",
+      "reports": 13
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "Roxbury",
+      "reports": 20
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 17
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "South End",
+      "reports": 17
+    },
+    {
+      "week": "2024-04-15",
+      "neighborhood": "West Roxbury",
+      "reports": 15
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Allston / Brighton",
+      "reports": 18
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Back Bay",
+      "reports": 27
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Boston",
+      "reports": 18
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Charlestown",
+      "reports": 16
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Dorchester",
+      "reports": 36
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 29
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "East Boston",
+      "reports": 56
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 6
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Greater Mattapan",
+      "reports": 10
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Hyde Park",
+      "reports": 15
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Jamaica Plain",
+      "reports": 23
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Roslindale",
+      "reports": 9
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "Roxbury",
+      "reports": 18
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 15
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "South End",
+      "reports": 23
+    },
+    {
+      "week": "2024-04-22",
+      "neighborhood": "West Roxbury",
+      "reports": 23
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Allston / Brighton",
+      "reports": 12
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Back Bay",
+      "reports": 19
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Boston",
+      "reports": 10
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Charlestown",
+      "reports": 16
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Dorchester",
+      "reports": 41
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 22
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "East Boston",
+      "reports": 25
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Jamaica Plain",
+      "reports": 17
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Roslindale",
+      "reports": 9
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "Roxbury",
+      "reports": 25
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "South Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 16
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "South End",
+      "reports": 25
+    },
+    {
+      "week": "2024-04-29",
+      "neighborhood": "West Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Allston / Brighton",
+      "reports": 14
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Back Bay",
+      "reports": 22
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Beacon Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Boston",
+      "reports": 16
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Dorchester",
+      "reports": 46
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 26
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "East Boston",
+      "reports": 45
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 24
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Greater Mattapan",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Hyde Park",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Jamaica Plain",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Mission Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Roslindale",
+      "reports": 4
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Roxbury",
+      "reports": 26
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 19
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "South End",
+      "reports": 15
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "West Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-05-06",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Allston / Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Back Bay",
+      "reports": 57
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Beacon Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Charlestown",
+      "reports": 14
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Dorchester",
+      "reports": 16
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 19
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "East Boston",
+      "reports": 57
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 15
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Greater Mattapan",
+      "reports": 5
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Hyde Park",
+      "reports": 7
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Jamaica Plain",
+      "reports": 12
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Roslindale",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "Roxbury",
+      "reports": 25
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "South End",
+      "reports": 20
+    },
+    {
+      "week": "2024-05-13",
+      "neighborhood": "West Roxbury",
+      "reports": 5
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Allston / Brighton",
+      "reports": 5
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Back Bay",
+      "reports": 16
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Beacon Hill",
+      "reports": 6
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Boston",
+      "reports": 6
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Charlestown",
+      "reports": 6
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Dorchester",
+      "reports": 19
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 12
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "East Boston",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 6
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Hyde Park",
+      "reports": 15
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Jamaica Plain",
+      "reports": 12
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Roslindale",
+      "reports": 5
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 25
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "South End",
+      "reports": 18
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "West Roxbury",
+      "reports": 3
+    },
+    {
+      "week": "2024-05-20",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Back Bay",
+      "reports": 18
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Beacon Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Boston",
+      "reports": 12
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Charlestown",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Dorchester",
+      "reports": 18
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 60
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Greater Mattapan",
+      "reports": 15
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Hyde Park",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Jamaica Plain",
+      "reports": 15
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Roslindale",
+      "reports": 4
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Roxbury",
+      "reports": 13
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "South Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 12
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "South End",
+      "reports": 19
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "West Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-05-27",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Back Bay",
+      "reports": 15
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Dorchester",
+      "reports": 31
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 15
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "East Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 9
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Hyde Park",
+      "reports": 14
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Mission Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Roslindale",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "Roxbury",
+      "reports": 16
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "South Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 16
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "South End",
+      "reports": 9
+    },
+    {
+      "week": "2024-06-03",
+      "neighborhood": "West Roxbury",
+      "reports": 10
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Allston / Brighton",
+      "reports": 22
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Back Bay",
+      "reports": 20
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Beacon Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Boston",
+      "reports": 20
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Dorchester",
+      "reports": 31
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 17
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "East Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 29
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Greater Mattapan",
+      "reports": 8
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Hyde Park",
+      "reports": 6
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Jamaica Plain",
+      "reports": 27
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Mission Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Roslindale",
+      "reports": 11
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "Roxbury",
+      "reports": 15
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "South End",
+      "reports": 16
+    },
+    {
+      "week": "2024-06-10",
+      "neighborhood": "West Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Back Bay",
+      "reports": 28
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Beacon Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Dorchester",
+      "reports": 10
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 3
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Greater Mattapan",
+      "reports": 3
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Hyde Park",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Jamaica Plain",
+      "reports": 7
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Mission Hill",
+      "reports": 10
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Roslindale",
+      "reports": 5
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "Roxbury",
+      "reports": 16
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 8
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "South End",
+      "reports": 7
+    },
+    {
+      "week": "2024-06-17",
+      "neighborhood": "West Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Allston / Brighton",
+      "reports": 15
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Back Bay",
+      "reports": 11
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Dorchester",
+      "reports": 14
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 10
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Jamaica Plain",
+      "reports": 10
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Mission Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Roslindale",
+      "reports": 4
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "Roxbury",
+      "reports": 22
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 17
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "South End",
+      "reports": 9
+    },
+    {
+      "week": "2024-06-24",
+      "neighborhood": "West Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Allston / Brighton",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Dorchester",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "East Boston",
+      "reports": 10
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Greater Mattapan",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Hyde Park",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Jamaica Plain",
+      "reports": 18
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Mission Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Roslindale",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "Roxbury",
+      "reports": 19
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-01",
+      "neighborhood": "West Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Allston / Brighton",
+      "reports": 17
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Beacon Hill",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Dorchester",
+      "reports": 15
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "East Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Greater Mattapan",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Hyde Park",
+      "reports": 25
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Jamaica Plain",
+      "reports": 16
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Roslindale",
+      "reports": 11
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "Roxbury",
+      "reports": 17
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 11
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "South End",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-08",
+      "neighborhood": "West Roxbury",
+      "reports": 10
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Allston / Brighton",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Back Bay",
+      "reports": 18
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Beacon Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Charlestown",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Dorchester",
+      "reports": 24
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 26
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "East Boston",
+      "reports": 6
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Greater Mattapan",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Hyde Park",
+      "reports": 10
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Jamaica Plain",
+      "reports": 9
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Mission Hill",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Roslindale",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "Roxbury",
+      "reports": 19
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 11
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "South End",
+      "reports": 13
+    },
+    {
+      "week": "2024-07-15",
+      "neighborhood": "West Roxbury",
+      "reports": 18
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Allston / Brighton",
+      "reports": 20
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Back Bay",
+      "reports": 14
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Beacon Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Charlestown",
+      "reports": 6
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Dorchester",
+      "reports": 12
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 23
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Greater Mattapan",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Hyde Park",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Jamaica Plain",
+      "reports": 10
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Mission Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Roslindale",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "Roxbury",
+      "reports": 15
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 10
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "South End",
+      "reports": 15
+    },
+    {
+      "week": "2024-07-22",
+      "neighborhood": "West Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Allston / Brighton",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Back Bay",
+      "reports": 15
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Beacon Hill",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Charlestown",
+      "reports": 2
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Dorchester",
+      "reports": 6
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 12
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "East Boston",
+      "reports": 27
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Greater Mattapan",
+      "reports": 4
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Jamaica Plain",
+      "reports": 6
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 8
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "South End",
+      "reports": 5
+    },
+    {
+      "week": "2024-07-29",
+      "neighborhood": "West Roxbury",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Back Bay",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Boston",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Charlestown",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Dorchester",
+      "reports": 17
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 14
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Jamaica Plain",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Roslindale",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 11
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "South End",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-05",
+      "neighborhood": "West Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Allston / Brighton",
+      "reports": 16
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Back Bay",
+      "reports": 18
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Dorchester",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 15
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "East Boston",
+      "reports": 17
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Hyde Park",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "Roxbury",
+      "reports": 13
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-12",
+      "neighborhood": "West Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Allston / Brighton",
+      "reports": 23
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Back Bay",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Charlestown",
+      "reports": 7
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Dorchester",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Hyde Park",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Roslindale",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-19",
+      "neighborhood": "West Roxbury",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Allston / Brighton",
+      "reports": 7
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Back Bay",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Beacon Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Charlestown",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Dorchester",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 9
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "East Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Greater Mattapan",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Hyde Park",
+      "reports": 3
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Jamaica Plain",
+      "reports": 12
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Mission Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Roslindale",
+      "reports": 6
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "Roxbury",
+      "reports": 5
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-08-26",
+      "neighborhood": "West Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Back Bay",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Charlestown",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Dorchester",
+      "reports": 12
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "East Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Mission Hill",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Roslindale",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "Roxbury",
+      "reports": 13
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 12
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-02",
+      "neighborhood": "West Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Allston / Brighton",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Back Bay",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Beacon Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Dorchester",
+      "reports": 16
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Jamaica Plain",
+      "reports": 12
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Mission Hill",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Roslindale",
+      "reports": 9
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "South End",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-09",
+      "neighborhood": "West Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Allston / Brighton",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Charlestown",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Dorchester",
+      "reports": 13
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "East Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Greater Mattapan",
+      "reports": 9
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Hyde Park",
+      "reports": 8
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Jamaica Plain",
+      "reports": 21
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "South End",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "West Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-16",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Allston / Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Back Bay",
+      "reports": 8
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Beacon Hill",
+      "reports": 17
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Boston",
+      "reports": 10
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Brighton",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Charlestown",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Dorchester",
+      "reports": 27
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 10
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Greater Mattapan",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Mission Hill",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 17
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "South End",
+      "reports": 7
+    },
+    {
+      "week": "2024-09-23",
+      "neighborhood": "West Roxbury",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Allston / Brighton",
+      "reports": 10
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Back Bay",
+      "reports": 10
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Boston",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Charlestown",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Dorchester",
+      "reports": 17
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 20
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Greater Mattapan",
+      "reports": 4
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Hyde Park",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Jamaica Plain",
+      "reports": 10
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Mission Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Roslindale",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Roxbury",
+      "reports": 11
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 6
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "South End",
+      "reports": 5
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "West Roxbury",
+      "reports": 1
+    },
+    {
+      "week": "2024-09-30",
+      "neighborhood": "Unspecified",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Allston",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Allston / Brighton",
+      "reports": 19
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Charlestown",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Dorchester",
+      "reports": 11
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Jamaica Plain",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Roslindale",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 8
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "South End",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-07",
+      "neighborhood": "West Roxbury",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Allston / Brighton",
+      "reports": 18
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Back Bay",
+      "reports": 9
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Charlestown",
+      "reports": 5
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Dorchester",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "Roxbury",
+      "reports": 12
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 7
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "South End",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-14",
+      "neighborhood": "West Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Allston / Brighton",
+      "reports": 8
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Back Bay",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Charlestown",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Dorchester",
+      "reports": 8
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Jamaica Plain",
+      "reports": 12
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Roslindale",
+      "reports": 7
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 9
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "South End",
+      "reports": 6
+    },
+    {
+      "week": "2024-10-21",
+      "neighborhood": "West Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Allston / Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Beacon Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Charlestown",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Dorchester",
+      "reports": 13
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Greater Mattapan",
+      "reports": 9
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Hyde Park",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Jamaica Plain",
+      "reports": 1
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Roslindale",
+      "reports": 4
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "Roxbury",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 2
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "South End",
+      "reports": 3
+    },
+    {
+      "week": "2024-10-28",
+      "neighborhood": "West Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Allston / Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Back Bay",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Charlestown",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Dorchester",
+      "reports": 9
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "East Boston",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Greater Mattapan",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Jamaica Plain",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Roslindale",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-04",
+      "neighborhood": "West Roxbury",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Allston / Brighton",
+      "reports": 6
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Back Bay",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Charlestown",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Dorchester",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 6
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Jamaica Plain",
+      "reports": 6
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Roslindale",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "Roxbury",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "South End",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-11",
+      "neighborhood": "West Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Allston / Brighton",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Back Bay",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Boston",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Charlestown",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Dorchester",
+      "reports": 13
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "East Boston",
+      "reports": 14
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Greater Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Jamaica Plain",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Roslindale",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "South Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-18",
+      "neighborhood": "West Roxbury",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Allston / Brighton",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Back Bay",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Beacon Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Charlestown",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Dorchester",
+      "reports": 11
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 4
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "East Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Jamaica Plain",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Roxbury",
+      "reports": 3
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "South Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 5
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "South End",
+      "reports": 2
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "West Roxbury",
+      "reports": 1
+    },
+    {
+      "week": "2024-11-25",
+      "neighborhood": "Unspecified",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Allston / Brighton",
+      "reports": 12
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Back Bay",
+      "reports": 6
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Dorchester",
+      "reports": 13
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "East Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Hyde Park",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Jamaica Plain",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Mattapan",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "South End",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-02",
+      "neighborhood": "West Roxbury",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Allston / Brighton",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Back Bay",
+      "reports": 7
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Charlestown",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Dorchester",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 6
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "East Boston",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Greater Mattapan",
+      "reports": 6
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Hyde Park",
+      "reports": 11
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "Roxbury",
+      "reports": 13
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 10
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "South End",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-09",
+      "neighborhood": "West Roxbury",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Allston",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Allston / Brighton",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Back Bay",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Beacon Hill",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Brighton",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Charlestown",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Dorchester",
+      "reports": 11
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "East Boston",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Greater Mattapan",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Hyde Park",
+      "reports": 6
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Jamaica Plain",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Roslindale",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "Roxbury",
+      "reports": 7
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "South End",
+      "reports": 14
+    },
+    {
+      "week": "2024-12-16",
+      "neighborhood": "West Roxbury",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Allston / Brighton",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Back Bay",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Boston",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Brighton",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Charlestown",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Dorchester",
+      "reports": 8
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Downtown / Financial District",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Greater Mattapan",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Hyde Park",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Jamaica Plain",
+      "reports": 8
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "Roxbury",
+      "reports": 8
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 3
+    },
+    {
+      "week": "2024-12-23",
+      "neighborhood": "South End",
+      "reports": 6
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Allston / Brighton",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Beacon Hill",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Boston",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Dorchester",
+      "reports": 14
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "East Boston",
+      "reports": 5
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Fenway / Kenmore / Audubon Circle / Longwood",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Greater Mattapan",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Hyde Park",
+      "reports": 2
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Jamaica Plain",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Mission Hill",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Roslindale",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "Roxbury",
+      "reports": 9
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "South Boston / South Boston Waterfront",
+      "reports": 1
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "South End",
+      "reports": 4
+    },
+    {
+      "week": "2024-12-30",
+      "neighborhood": "West Roxbury",
+      "reports": 2
+    }
+  ]
+}

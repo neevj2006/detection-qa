@@ -1,0 +1,40 @@
+:root{color-scheme:light;font-family:"Segoe UI",sans-serif;color:#202c27;background:#f4f6f2;--green:#155846;--border:#d4ded6}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#172c25;color:#f0f7f1;padding:1rem max(1rem,calc((100vw - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:1rem}
+header a{color:inherit;text-decoration:none}
+.brand{font-weight:750;font-size:1.2rem}
+nav{display:flex;gap:1.1rem}
+nav [aria-current]{border-bottom:2px solid #a9d7a7}
+main{max-width:1120px;margin:auto;padding:1.5rem 1rem 3rem}
+h1{margin:.2rem 0;font-size:clamp(1.75rem,4vw,2.7rem);letter-spacing:-.04em}
+h2{margin-top:0}
+h3{font-size:1rem}
+a{color:var(--green);text-underline-offset:3px}
+.toolbar,.actions,.legend{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.toolbar{justify-content:space-between}
+.review-grid,.comparisons{display:grid;grid-template-columns:minmax(0,2fr) minmax(245px,1fr);gap:1rem;align-items:start}
+.comparisons{grid-template-columns:repeat(2,minmax(0,1fr))}
+[hidden]{display:none!important}
+.panel{background:white;border:1px solid var(--border);border-radius:10px;padding:1.1rem;margin-bottom:1rem}
+.frame{position:relative;background:#172c25;line-height:0;border-radius:10px;overflow:hidden;max-width:calc(67vh * var(--ratio, 1))}
+.frame img,.frame canvas{width:100%;height:auto;display:block}
+.frame canvas{position:absolute;inset:0;pointer-events:none}
+.legend{padding:.7rem 0;font-size:.875rem}
+.legend span:before{content:"";display:inline-block;width:.75em;height:.75em;background:#806300;margin-right:.4em}
+.legend span:nth-child(2):before{background:#006e91}
+select,button{font:inherit;border:1px solid var(--border);border-radius:6px;padding:.5rem .65rem}
+button{background:var(--green);color:white;cursor:pointer;font-weight:600}
+button.secondary,select{background:white;color:#202c27}
+button:disabled{opacity:.5;cursor:wait}
+form{margin-top:1rem;display:grid;gap:.45rem}
+img.chart{max-width:100%}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+#qa{overflow-x:auto}
+td,th{text-align:left;padding:.45rem .3rem;border-bottom:1px solid var(--border)}
+.alert{color:#9d2d13;font-weight:750}
+.clear{color:var(--green);font-weight:750}
+details{margin-top:.75rem}
+summary{cursor:pointer}
+.bar{height:.6rem;background:#c0d9c7;border-radius:3px;margin:.25rem 0 .7rem}
+@media(max-width:760px){.review-grid,.comparisons{grid-template-columns:1fr}}
